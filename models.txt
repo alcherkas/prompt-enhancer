@@ -1,0 +1,5 @@
+gpt-5.1-codex-max
+claude-haiku-4.5
+gemini-3-pro-preview
+claude-sonnet-4.5
+gpt-4.1
